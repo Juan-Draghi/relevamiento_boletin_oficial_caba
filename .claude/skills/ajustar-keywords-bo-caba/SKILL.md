@@ -5,7 +5,7 @@ description: >-
   auditables en las keywords, keywords condicionales, verbos de acción, normas
   curadas y organismos prioritarios del detector del Boletín Oficial CABA, y
   revisar estrategias de detección sobre un período de registros. Use when
-  the assistant (Claude Code or Codex) works in the relevamiento_boletin_oficial_caba
+  Claude Code works in the relevamiento_boletin_oficial_caba
   repository and the user asks to add, replace or remove a detection term or
   pattern, correct a false positive or an identified omission through
   configuration, tune manual-review routing, or review how terms performed in
@@ -32,7 +32,7 @@ En ambos modos, toda propuesta pasa por la **comparación previa** y por la apro
    - `bo_detector/classifier.py`;
    - `scripts/revisar_estrategias.py`;
    - `docs/seguimiento/log_ajustes.md`.
-2. Leer el `AGENTS.md` vigente (en Claude Code se carga mediante `CLAUDE.md`) y ejecutar `git status -sb` antes de editar.
+2. Leer el `CLAUDE.md` vigente y ejecutar `git status -sb` antes de editar.
 3. Leer completamente [references/criterios-configuracion.md](references/criterios-configuracion.md).
 4. Inspeccionar el caso aportado y la implementación actual. No inferir el efecto de una lista solamente por su nombre.
 5. En un ajuste puntual, reunir como mínimo:
