@@ -191,7 +191,7 @@ Precauciones:
 - Informar `N/D` cuando no exista un denominador suficiente.
 - No calcular recall ni F1 hasta contar con un universo completamente revisado que permita conocer las omisiones de forma defendible. El porcentaje de omisiones identificadas no es recall.
 - Tratar `data/seguimiento/*.json` como datos reales del usuario: no borrarlos, sobrescribirlos, normalizarlos ni usarlos para pruebas destructivas.
-- `.claude/settings.json` bloquea la edicion de los JSON semanales reales de `data/seguimiento/`. No eludir esa regla.
+- `.claude/settings.json` bloquea la edicion de los JSON semanales reales de `data/seguimiento/` con las herramientas de archivos y con los comandos de shell que Claude Code reconoce. No cubre scripts de Python ni otros programas que abran archivos: no modificar esos JSON por ningun medio, tampoco mediante scripts.
 - Para pruebas manuales o de navegador, usar una copia temporal y verificar su eliminacion al finalizar.
 - No agregar, commitear ni subir a Git los JSON semanales reales de `data/seguimiento`.
 - El unico JSON versionado en ese directorio es `data/seguimiento/ejemplo_seguimiento.json`, que contiene datos ficticios y documenta el esquema.

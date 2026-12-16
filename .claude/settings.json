@@ -8,8 +8,7 @@
       "Bash(git log:*)"
     ],
     "deny": [
-      "Edit(/data/seguimiento/20*.json)",
-      "Write(/data/seguimiento/20*.json)"
+      "Edit(/data/seguimiento/20*.json)"
     ]
   }
 }
