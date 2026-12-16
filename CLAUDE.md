@@ -196,7 +196,7 @@ Precauciones:
 - No agregar, commitear ni subir a Git los JSON semanales reales de `data/seguimiento`.
 - El unico JSON versionado en ese directorio es `data/seguimiento/ejemplo_seguimiento.json`, que contiene datos ficticios y documenta el esquema.
 - Si un JSON real ya estuviera versionado, retirarlo solo del indice con `git rm --cached`; nunca eliminar el archivo local como parte de esa operacion.
-- La sincronizacion de Google Drive no sustituye una politica de respaldo. Mantener una copia periodica adicional en una ubicacion controlada distinta del directorio de trabajo.
+- La sincronizacion de OneDrive no sustituye una politica de respaldo. Mantener una copia periodica adicional en una ubicacion controlada distinta del directorio de trabajo.
 
 ## Aplicacion de escritorio
 
@@ -285,12 +285,12 @@ Si el usuario pide crear un PR, abrirlo como draft salvo que indique lo contrari
 
 ## Consideraciones de codificacion
 
-El proyecto corre en Windows y rutas de Google Drive. Tener cuidado con:
+El proyecto corre en Windows, en una carpeta sincronizada con OneDrive. Tener cuidado con:
 
 - codificacion Unicode en PowerShell;
 - acentos y variantes Unicode;
 - normalizacion de texto;
-- permisos de Google Drive;
+- permisos y sincronizacion de OneDrive;
 - procesos Flask viejos escuchando en el puerto `7862`.
 
 Para pruebas manuales desde shell, si aparecen caracteres `?` en acentos, usar strings sin acentos o escapes Unicode.

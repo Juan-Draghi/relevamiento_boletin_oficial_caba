@@ -109,7 +109,7 @@ El registro conserva:
 
 Una consulta repetida actualiza el mismo ejemplar y no vuelve a sumar sus normas. Los indicadores se calculan desde los registros guardados; no se persisten totales derivados.
 
-Los JSON semanales contienen datos operativos reales y no se versionan en el repositorio de código. Permanecen en el equipo dentro de `data/seguimiento` y deben incluirse en una política de respaldo separada. La sincronización de Google Drive no reemplaza por sí sola ese respaldo.
+Los JSON semanales contienen datos operativos reales y no se versionan en el repositorio de código. Permanecen en el equipo dentro de `data/seguimiento` y deben incluirse en una política de respaldo separada. La sincronización de OneDrive no reemplaza por sí sola ese respaldo.
 
 El archivo versionado `data/seguimiento/ejemplo_seguimiento.json` documenta el esquema con datos ficticios. Los indicadores se recalculan siempre desde los JSON locales reales.
 

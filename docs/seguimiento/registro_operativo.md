@@ -99,7 +99,7 @@ La persistencia utiliza únicamente la biblioteca estándar de Python y archivos
 - Los archivos JSON semanales contienen datos operativos reales y no forman parte del repositorio de código.
 - `data/seguimiento/*.json` está excluido por Git; la única excepción es `ejemplo_seguimiento.json`, que contiene datos ficticios y documenta el esquema.
 - Si un archivo real ya estuviera versionado, se retira solo del índice con `git rm --cached` y se verifica que el archivo local permanezca intacto.
-- La sincronización de Google Drive no reemplaza una política de respaldo; se recomienda una copia periódica adicional en otra ubicación controlada.
+- La sincronización de OneDrive no reemplaza una política de respaldo; se recomienda una copia periódica adicional en otra ubicación controlada.
 - Una edición manual incorrecta del JSON puede invalidar el archivo; la aplicación valida el esquema al leerlo.
 - Los archivos se escriben primero con extensión temporal y luego se reemplazan, para reducir el riesgo de corrupción.
 - La categoría original y la decisión manual se preservan al repetir una consulta.
