@@ -128,7 +128,7 @@ Esperar aprobación explícita de esta ficha. Una autorización genérica anteri
 
 ## Aplicar el cambio aprobado
 
-1. Confirmar con `git status -sb` que `config/config_keywords.json` no tiene cambios previos sin registrar. Si los tiene, detenerse e informar.
+1. Confirmar con `git status -sb` que `config/config_keywords.json` no tiene cambios previos sin registrar. Si los tiene, detenerse e informar. Los ajustes ya registrados en el log y todavía sin commit son trabajo aprobado: se conservan. Antes de editar, copiar `config/config_keywords.json` a una carpeta de resguardo de esta operación, fuera del repositorio (por ejemplo, el scratchpad de la sesión).
 2. Editar `config/config_keywords.json` con un parche mínimo.
 3. Conservar UTF-8, indentación, orden de claves y orden relativo de los valores existentes.
 4. Insertar una nueva entrada según la convención visible de la lista. No normalizar ni reordenar masivamente.
@@ -160,9 +160,9 @@ Si alguna validación falla, no registrar el cambio como favorable ni ofrecer co
 
 Nunca dejar una configuración modificada sin su registro. Si la validación no puede corregirse dentro del alcance aprobado, o si falla la escritura del log:
 
-1. Revertir la configuración al estado registrado: `git checkout -- config/config_keywords.json` (sólo es seguro porque el paso 1 de «Aplicar» confirmó que no había cambios previos).
+1. Restaurar la configuración desde el resguardo tomado en el paso 1 de «Aplicar». No usar `git checkout --` ni `git restore`: borrarían también los ajustes aprobados que todavía no tienen commit, y el log quedaría registrando cambios que ya no están.
 2. Retirar la prueba agregada para ese cambio.
-3. Verificar con `git status -sb` que la configuración quedó sin cambios.
+3. Verificar que `config/config_keywords.json` quedó idéntico al resguardo.
 4. Informar la causa y el estado final.
 
 ## Registrar en el log
