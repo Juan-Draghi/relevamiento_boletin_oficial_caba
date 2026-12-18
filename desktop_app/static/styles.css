@@ -590,6 +590,7 @@ h2 {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  justify-content: flex-end;
   gap: 12px;
 }
 
@@ -606,15 +607,23 @@ h2 {
 
 .decision-options--horizontal .decision-choice span {
   min-width: 90px;
+  min-height: 38px; /* igual que .btn, para alinear con "Guardar control" */
 }
 
+/* El botón queda en la misma fila que las opciones y el mensaje de
+   guardado ocupa una fila propia, sin desplazar al botón. */
 .review-save-block {
-  display: grid;
-  min-width: 140px;
+  display: contents;
 }
 
 .review-save-block .save-status {
-  margin-top: 4px;
+  flex: 0 0 100%;
+  width: 0;
+  min-width: 100%;
+  min-height: 18px;
+  margin-top: -8px;
+  line-height: 18px;
+  text-align: right;
 }
 
 .pending-warning {
@@ -925,6 +934,14 @@ h2 {
 
   .decision-options--horizontal {
     flex-wrap: wrap;
+  }
+
+  .review-form--compact {
+    justify-content: flex-start;
+  }
+
+  .review-save-block .save-status {
+    text-align: left;
   }
 
   .indicators-heading {
